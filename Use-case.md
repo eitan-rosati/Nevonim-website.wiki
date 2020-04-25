@@ -47,12 +47,18 @@ Facebook, Google, Email and password
 * 5.1. If the system failed to save the changes, An message that describe the problem will be uploaded 
 * Post Conditions: The system will save and show the changes that the service provider did.
 ## 4.Search
-* Brief Description:
+* Brief Description: The user can search a activity/service
 * Actors: users.
 * Pre-Conditions: None.
 * Basic Flow:
+1. The system show three kind of search- by category, by location, by username and password.
+2. The user will chose the type of search and will use it.
+3. The system will create a query with the the paramters of the user.
+4. The system will upload the query result in the same page.
 * Alternative Flow:
-* Post Conditions:
+* 2.1. If the user select a catgory, all the sub categories will show too(if theres any).
+* 4.1. If the system don't find results to the query, the system will inform the user.
+* Post Conditions: The user will get information about all the services/activities related to his search.
 ## 5.Request for Service
 * Brief Description:
 * Actors: users.
