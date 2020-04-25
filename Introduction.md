@@ -1,1 +1,0 @@
-about the project and nevonim
