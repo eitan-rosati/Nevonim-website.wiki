@@ -37,9 +37,15 @@ Facebook, Google, Email and password
 * Actors: service provider.
 * Pre-Conditions: the service provider log in the system sucssesfully.
 * Basic Flow:
-1. 
+1. The service provider request for the system to edit his profile page
+2. The system send the service provider custom page to edit his profile.
+3. The service provider custom his page(edit/change/add/delete).
+4. The service provider save the edit.
+5. The system save the changes in the database.
+6. The system upload the changes.
 * Alternative Flow:
-* Post Conditions:
+* 5.1. If the system failed to save the changes, An message that describe the problem will be uploaded 
+* Post Conditions: The system will save and show the changes that the service provider did.
 ## 4.Search
 * Brief Description:
 * Actors: users.
