@@ -13,9 +13,9 @@
 5. After that, the system will validate the information and save it in the database, and if all the information is valid the system will create an account.
 6. the user/service provider will get the page of the login. 
 * Alternative Flow:
-3.1. In a case that one of the way of access failed the system will send an error message.
-3.2. If the chosen way to access is email and password, the system will send an email to confirm that.
-4.1. If the the questions answer are not valid the system will let the user/service provider to answer this question again.  
+3.1.  In a case that one of the way of access failed the system will send an error message.
+3.2.  If the chosen way to access is email and password, the system will send an email to confirm that.
+4.1.  If the the questions answer are not valid the system will let the user/service provider to answer this question again.  
 * Post Conditions:  The system will create a new account for the user, for the service provider the account will be created after the permision of the admins.
 ## 2.Login
 * Brief Description: 
