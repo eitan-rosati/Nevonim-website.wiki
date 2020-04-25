@@ -1,29 +1,28 @@
 <a href="https://ibb.co/fF2HR36"><img src="https://i.ibb.co/mTG4snZ/Use-Case-1.png" alt="Use-Case-1" border="0"></a>
 
 ### Use Case Template
-## 1.Registration-
+## 1.Registration
 * Brief Description: 
-* Actors: 
-users, service provider.
+* Actors: users, service provider.
 * Pre-Conditions: None.
 * Basic Flow:
 * Alternative Flow:
 * Post Conditions:
-## 2.Login-
+## 2.Login
 * Brief Description: 
 * Actors: users, service provider, admin.
 * Pre-Conditions: the user/service provider have an account.
 * Basic Flow:
 * Alternative Flow:
 * Post Conditions:
-## 3.Edit Profile-
+## 3.Edit Profile
 * Brief Description:
 * Actors: service provider.
 * Pre-Conditions: the service provider log in the system sucssesfully.
 * Basic Flow:
 * Alternative Flow:
 * Post Conditions:
-## 4.Search-
+## 4.Search
 * Brief Description:
 * Actors: users.
 * Pre-Conditions: None.
@@ -37,21 +36,21 @@ users, service provider.
 * Basic Flow:
 * Alternative Flow:
 * Post Conditions:
-## 6.Chat-
+## 6.Chat
 * Brief Description:
 * Actors: users, service provider.
 * Pre-Conditions: The service provider and the user log in the system sucssesfully.
 * Basic Flow:
 * Alternative Flow:
 * Post Conditions:
-## 7.Manage System-
+## 7.Manage System
 * Brief Description:
 * Actors: admin.
 * Pre-Conditions: The admin log in the system sucssesfully.
 * Basic Flow:
 * Alternative Flow:
 * Post Conditions:
-## 8.Get statistics-
+## 8.Get statistics
 * Brief Description:
 * Actors: admin.
 * Pre-Conditions: The admin log in the system sucssesfully.
