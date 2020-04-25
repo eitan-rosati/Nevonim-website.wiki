@@ -2,10 +2,12 @@
 
 ### Use Case Template
 ## 1.Registration
-* Brief Description: 
-* Actors: users, service provider.
-* Pre-Conditions: None.
+* Brief Description:  the process to create an account in the system and get more options in the site.
+* Actors:  users, service provider.
+* Pre-Conditions:  None.
 * Basic Flow:
+1. The button of the registration was pressed
+2. The system will show two diffrent
 * Alternative Flow:
 * Post Conditions:
 ## 2.Login
