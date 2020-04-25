@@ -3,7 +3,8 @@
 ### Use Case Template
 ## 1.Registration-
 * Brief Description: 
-* Actors: users, service provider.
+* Actors: 
+users, service provider.
 * Pre-Conditions: None.
 * Basic Flow:
 * Alternative Flow:
