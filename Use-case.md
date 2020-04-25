@@ -20,17 +20,24 @@
 * 4.1.  If the the questions answer are not valid the system will let the user/service provider to answer this question again.  
 * Post Conditions:  The system will create a new account for the user, for the service provider the account will be created after the permision of the admins.
 ## 2.Login
-* Brief Description: 
+* Brief Description: The user/service provider/admin enter to his account and get permissions 
 * Actors: users, service provider, admin.
 * Pre-Conditions: the user/service provider have an account.
 * Basic Flow:
+1.  The login button was pressed
+2.  The user/admin/service provider choose one of the following ways to access-
+Facebook, Google, Email and password
+3.  The system will check if the details are correct, if the account exists and  the details are correct the system will give permissions according to the account type.
 * Alternative Flow:
-* Post Conditions:
+* 2.1. If the user/service provider/admin press the button "Forget Password" a temporary password will be send to his email.
+* 3.1. If the system not recognize the account/the details are wrong, the system will send an error message.
+* Post Conditions: The user/service provider/admin will be able to access to his account and get permissions.
 ## 3.Edit Profile
-* Brief Description:
+* Brief Description: The service provider will custom and edit his profile.
 * Actors: service provider.
 * Pre-Conditions: the service provider log in the system sucssesfully.
 * Basic Flow:
+1. 
 * Alternative Flow:
 * Post Conditions:
 ## 4.Search
