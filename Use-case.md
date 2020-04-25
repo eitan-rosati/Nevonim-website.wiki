@@ -3,56 +3,56 @@
 ### Use Case Template
 ## 1.Registration-
 * Brief Description:
-* Actors:
+* Actors: users, service provider.
 * Pre-Conditions:
 * Basic Flow:
 * Alternative Flow:
 * Post Conditions:
 ## 2.Login-
 * Brief Description:
-* Actors:
+* Actors: users, service provider, admin.
 * Pre-Conditions:
 * Basic Flow:
 * Alternative Flow:
 * Post Conditions:
 ## 3.Edit Profile-
 * Brief Description:
-* Actors:
+* Actors: service provider.
 * Pre-Conditions:
 * Basic Flow:
 * Alternative Flow:
 * Post Conditions:
 ## 4.Search-
 * Brief Description:
-* Actors:
+* Actors: users.
 * Pre-Conditions:
 * Basic Flow:
 * Alternative Flow:
 * Post Conditions:
 ## 5.Request for Service
 * Brief Description:
-* Actors:
+* Actors: users.
 * Pre-Conditions:
 * Basic Flow:
 * Alternative Flow:
 * Post Conditions:
 ## 6.Chat-
 * Brief Description:
-* Actors:
+* Actors: users, service provider.
 * Pre-Conditions:
 * Basic Flow:
 * Alternative Flow:
 * Post Conditions:
 ## 7.Manage System-
 * Brief Description:
-* Actors:
+* Actors: admin.
 * Pre-Conditions:
 * Basic Flow:
 * Alternative Flow:
 * Post Conditions:
 ## 8.Get statistics-
 * Brief Description:
-* Actors:
+* Actors: admin.
 * Pre-Conditions:
 * Basic Flow:
 * Alternative Flow:
