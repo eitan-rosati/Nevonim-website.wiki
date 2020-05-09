@@ -1,2 +1,2 @@
-| Num | Risk Type | Risk | Risk Code |
+| Num |    Risk Type    |        Risk        | Risk Code |
 |---|---|---|---|
