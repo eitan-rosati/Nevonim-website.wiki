@@ -5,4 +5,4 @@
 |  3  |   Product   |           |   1   |
 |  4  | Development | The association change the requirments in a way that product will not be completed in time or we will not be able to add all the expected features |   1   |
 |  5  |   Product   | The assimilation of unknown Technologies and to connect between them will be more complicated than expected |   4   |
-|  6  |   Product   |           |   3   |
+|  6  |   Product   | The website need to be accessible to diverse users(alders, service providers, admins) at the same time |   3   |
