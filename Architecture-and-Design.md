@@ -5,4 +5,6 @@ Our system will have three types of user: Navon (elders and members of their fam
 The site will be created with react (a JavaScript library) and for all the backend we will use firebase and store all data on firestore. 
 
 ## Design:
+### StateChart Digram:
 <a href="https://ibb.co/NVtTpZH"><img src="https://i.ibb.co/ZLG2KWk/Statechart-Diagram1.jpg" alt="Statechart-Diagram1" border="0"></a>
+the StateChart show the basic flows in the site. but from any state we can return to the Home page. 
