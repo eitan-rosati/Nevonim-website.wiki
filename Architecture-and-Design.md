@@ -7,4 +7,5 @@ The site will be created with react (a JavaScript library) and for all the backe
 ## Design:
 ### StateChart Digram:
 <a href="https://ibb.co/NVtTpZH"><img src="https://i.ibb.co/ZLG2KWk/Statechart-Diagram1.jpg" alt="Statechart-Diagram1" border="0"></a>
-the StateChart show the basic flows in the site. but from any state we can return to the Home page. 
+### Notes:
+* The StateChart show the basic flows in the site. but from any state we can return to the Home page. 
