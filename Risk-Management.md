@@ -9,7 +9,7 @@
 ### Risk Response:
 | Risk Number | Response Type | Response |
 |---|---|---|
-|      1      | Mitigate |  |
+|      1      | Mitigate | when we will work on the functionality of the site the group will be devise to two teams and any team will have a specific task, so if one of the team member is not available we will know how to continue the job |
 |      2      | Accept |  |
 |      3      | Accept and Mitigate |  |
 |      4      | Accept and Mitigate |  |
