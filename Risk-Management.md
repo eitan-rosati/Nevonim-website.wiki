@@ -9,8 +9,8 @@
 ### Risk Response:
 | Risk Number | Response Type | Response |
 |---|---|---|
-|      1      | Mitigate | when we will work on the functionality of the site the group will be devise to two teams and any team will have a specific task, so if one of the team member is not available we will know how to continue the job |
-|      2      | Accept |  |
-|      3      | Accept and Mitigate |  |
-|      4      | Accept and Mitigate |  |
-|      5      | Mitigate |  |
+|      1      | Mitigate | When we will work on the functionality of the site the group will be devise to two teams and any team will have a specific task, so if one of the team members is not available we will know how to continue the job |
+|      2      | Accept | We will clarify with our clients which requirments and features are the most important and we will start with them, at the same time we will the check the schedule and we assign to any task an maximum amount of time|
+|      3      | Accept and Mitigate | We will work with our client in all the project steps and we will understand with our client which requirment he want and inform him how is going to be executed |
+|      4      | Accept and Mitigate | We will learn the technolgies we will use in the project before starting to write code and we will try to use Libraries that we will provide us methods that will help us |
+|      5      | Mitigate | when we will work on features we will show the work to our client and with them we will thing together how to provide accessibility to all our users |
